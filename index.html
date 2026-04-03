@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxe Trail - رحلات فاخرة</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: "Cairo", sans-serif;
+    background: #f8f8f8;
+    color: #333;
+}
+
+header {
+    background: #0c1b2a;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header img {
+    width: 120px;
+}
+
+h1 {
+    margin: 10px 0;
+}
+
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+.services, .destinations {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+button {
+    background: gold;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+footer {
+    background: #0c1b2a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <img src="logo.png" alt="Luxe Trail Logo">
+    <h1>Luxe Trail</h1>
+    <p>رحلات فاخرة وتجارب لا تُنسى</p>
+</header>
+
+<section>
+    <h2>من نحن</h2>
+    <p>نحن شركة سياحة متخصصة في تقديم رحلات فاخرة حول العالم مع خدمات عالية الجودة وتجارب مميزة.</p>
+</section>
+
+<section>
+    <h2>خدماتنا</h2>
+    <div class="services">
+        <div class="card">حجز فنادق فاخرة</div>
+        <div class="card">تنظيم رحلات سياحية</div>
+        <div class="card">خدمات VIP</div>
+    </div>
+</section>
+
+<section>
+    <h2>وجهات مميزة</h2>
+    <div class="destinations">
+        <div class="card">مصر 🇪🇬</div>
+        <div class="card">دبي 🇦🇪</div>
+        <div class="card">فرنسا 🇫🇷</div>
+    </div>
+</section>
+
+<section>
+    <h2>احجز رحلتك الآن</h2>
+    <button onclick="alert('سيتم التواصل معك قريبًا!')">تواصل معنا</button>
+</section>
+
+<footer>
+    <p>© 2026 Luxe Trail - جميع الحقوق محفوظة</p>
+</footer>
+
+</body>
+</html>
